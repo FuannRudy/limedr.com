@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<!-- 柠檬 favicon（emoji 方式） -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍋</text></svg>">
+
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>柠梦工作室</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background-color: #f0f8ff;
+            background-image: radial-gradient(circle, #ffffff 20%, transparent 20%),
+                              radial-gradient(circle, #ffffff 20%, transparent 20%);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .header {
+            margin-bottom: 50px;
+        }
+
+        .lime-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #98FB98 0%, #90EE90 100%);
+            border-radius: 50% 10% 50% 10%;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .lime-icon::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 15px;
+            height: 25px;
+            background-color: #228B22;
+            border-radius: 50% 0;
+            transform: rotate(45deg);
+        }
+
+        h1 {
+            color: #2E8B57;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            color: #5F9EA0;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .software-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .software-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid #E0FFFF;
+        }
+
+        .software-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .software-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #98FB98 0%, #90EE90 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+        }
+
+        .software-name {
+            font-size: 1.3em;
+            color: #2E8B57;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .software-desc {
+            color: #5F9EA0;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .btn-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #98FB98 0%, #90EE90 100%);
+            color: #2E8B57;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(152, 251, 152, 0.3);
+        }
+
+        .btn-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(152, 251, 152, 0.4);
+        }
+
+        .footer {
+            color: #5F9EA0;
+            font-size: 0.9em;
+            margin-top: 50px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .lime-icon {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="lime-icon"></div>
+            <h1>柠梦工作室</h1>
+            <p class="subtitle">创造美好的数字体验</p>
+        </div>
+
+        <div class="software-grid">
+            <div class="software-card">
+                <div class="software-icon">🎨</div>
+                <h3 class="software-name">柠梦程序</h3>
+                <p class="software-desc">专业的数字绘画工具，让您的创意无限发挥</p>
+                <a href="https://xg9.cn/my/LaLAbA" class="btn-link" target="_blank">查看作品</a>
+            </div>
+
+            <div class="software-card">
+                <div class="software-icon">📝</div>
+                <h3 class="software-name">柠梦笔记</h3>
+                <p class="software-desc">简洁优雅的笔记应用，记录生活中的点点滴滴</p>
+                <a href="https://xg9.cn/my/Dlw1Y7" class="btn-link" target="_blank">查看作品</a>
+            </div>
+
+            <div class="software-card">
+                <div class="software-icon">🎵</div>
+                <h3 class="software-name">柠梦音乐</h3>
+                <p class="software-desc">纯净的音乐播放器，享受高品质的音乐体验</p>
+                <a href="https://xg9.cn/my/n3eg6x" class="btn-link" target="_blank">查看作品</a>
+            </div>
+
+            <div class="software-card">
+                <div class="software-icon">📚</div>
+                <h3 class="software-name">柠梦阅读</h3>
+                <p class="software-desc">舒适的电子书阅读器，让阅读成为一种享受</p>
+                <a href="https://example.com/limereader" class="btn-link" target="_blank">查看作品</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 柠梦工作室 | 用心创造，用爱分享</p>
+        </div>
+    </div>
+
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为卡片添加点击效果
+            const cards = document.querySelectorAll('.software-card');
+            cards.forEach(card => {
+                card.addEventListener('click', function(e) {
+                    if (!e.target.classList.contains('btn-link')) {
+                        this.style.transform = 'scale(0.98)';
+                        setTimeout(() => {
+                            this.style.transform = '';
+                        }, 150);
+                    }
+                });
+            });
+
+            // 添加滚动动画
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
+
